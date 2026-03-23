@@ -8,7 +8,7 @@ public class Reader {
         this.firstName = firstName;
         this.lastName = lastName;
         this.cardNumber = cardNumber;
-        this.borrowedCount = 0; // Starts at 0 [cite: 54]
+        this.borrowedCount = 0; // Starts at 0
     }
 
     public void printData() {
@@ -16,12 +16,12 @@ public class Reader {
     }
 
     public void increaseBorrowedCount() {
-        this.borrowedCount++; // [cite: 55]
+        this.borrowedCount++; //
     }
 
     public void decreaseBorrowedCount() {
         if (this.borrowedCount > 0) {
-            this.borrowedCount--; // [cite: 55]
+            this.borrowedCount--; //
         }
     }
 }
